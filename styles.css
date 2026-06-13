@@ -1,0 +1,136 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.game-container {
+    max-width: 600px;
+    background-color: white;
+    margin: auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgb(20, 204, 100);
+}
+
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+    justify-content: center;
+    margin: 20px 10px;
+}
+
+.color-box {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: 2px solid #ccc;
+    transition: transform 0.2s ease;
+}
+    .color-box:hover{
+    transform: scale(1.15);
+}
+
+
+#mode {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    box-shadow: 5px 5px 5px black;
+    padding: 10px;
+    width: 200px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    gap: 10px;
+}
+
+#dark,
+#light {
+    width: 60px;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#dark {
+    background-color: black;
+    color: white;
+}
+
+#light {
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+#target-box{
+    display:inline-block;
+    width:30px;
+    height:30px;
+    border:2px solid black;
+    border-radius:5px;
+    margin-left:10px;
+    vertical-align:middle;
+}
+.score-pop{
+    animation: scorePop 0.3s ease;
+}
+
+@keyframes scorePop{
+    0%{
+        transform: scale(1);
+    }
+    50%{
+        transform: scale(1.5);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+.warning{
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity:0.3;
+    }
+}
+#start-btn{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 10px;
+    font-size: 16px;
+     transition: all 0.3s ease;
+}
+
+#start-btn:hover{
+    transform: scale(1.05);
+}
+
+#reset-btn{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+     transition: all 0.3s ease;
+}
+
+#reset-btn:hover{
+    transform: scale(1.05);
+}
